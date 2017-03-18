@@ -116,32 +116,32 @@
 		</div>
 		<div settings show-if="show_main_nav" class="collapse navbar-collapse" id="myNavbar">
 		    <div menu content="main_nav" label="Navigation Menu">
-            <div class="hs-menu-wrapper active-branch hs-menu-flow-horizontal" role="navigation">
-                <ul>
-                    <li class="hs-menu-item hs-menu-depth-1 hs-item-has-children">
-                        <a href="#">Menu Item 1</a>
-                        <ul class="hs-menu-children-wrapper">
-                            <li class="hs-menu-item hs-menu-depth-2 hs-item-has-children">
-                                <a href="#">Sub-menu Item 1</a>
-                                <ul class="hs-menu-children-wrapper">
-                                    <li class="hs-menu-item hs-menu-depth-3">
-                                        <a href="#">Another Item</a>
-                                    </li>
-                                </ul>
-                            </li>
-                            <li class="hs-menu-item hs-menu-depth-2">
-                                <a href="#">Sub-menu Item 2</a>
-                            </li>
+                  <div class="hs-menu-wrapper active-branch hs-menu-flow-horizontal" role="navigation">
+                      <ul>
+                          <li class="hs-menu-item hs-menu-depth-1 hs-item-has-children">
+                              <a href="#">Menu Item 1</a>
+                              <ul class="hs-menu-children-wrapper">
+                                  <li class="hs-menu-item hs-menu-depth-2 hs-item-has-children">
+                                      <a href="#">Sub-menu Item 1</a>
+                                      <ul class="hs-menu-children-wrapper">
+                                          <li class="hs-menu-item hs-menu-depth-3">
+                                              <a href="#">Another Item</a>
+                                          </li>
+                                      </ul>
+                                  </li>
+                                  <li class="hs-menu-item hs-menu-depth-2">
+                                      <a href="#">Sub-menu Item 2</a>
+                                  </li>
+                            </ul>
+                          </li>
+                          <li class="hs-menu-item hs-menu-depth-1">
+                              <a href="#">Menu Item 3</a>
+                          </li>
+                          <li class="hs-menu-item hs-menu-depth-1">
+                              <a href="#">Menu Item 4</a>
+                          </li>
                       </ul>
-                    </li>
-                    <li class="hs-menu-item hs-menu-depth-1">
-                        <a href="#">Menu Item 3</a>
-                    </li>
-                    <li class="hs-menu-item hs-menu-depth-1">
-                        <a href="#">Menu Item 4</a>
-                    </li>
-                </ul>
-            </div>			
+                  </div>			
 		    </div>
 		</div>
 	  </div>
