@@ -1,7 +1,6 @@
 ## Template Header Sample Code
 **THEME.JSON**
-` 
-"settings":[
+    "settings":[
     {
       "group" : "Header",
       "settings" : [
@@ -77,7 +76,7 @@
       ]
     }
   ],
-`
+
 
 
 **NAV.HTML**
