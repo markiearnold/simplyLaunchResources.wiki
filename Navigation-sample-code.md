@@ -1,6 +1,7 @@
 ## Template Header Sample Code
 **THEME.JSON**
-  "settings":[
+```
+"settings":[
     {
       "group" : "Header",
       "settings" : [
@@ -76,11 +77,12 @@
       ]
     }
   ],
-
+```
 
 
 **NAV.HTML**
-`<style class="belch-compile">
+```
+<style class="belch-compile">
     nav.navbar .hs-menu-wrapper ul li a {
         color: {{getSetting(block, "main_menu_text_color")}} !important;
     }
@@ -97,7 +99,9 @@
         color: {{getSetting(block, "main_menu_flyout_text_color")}} !important;
     }
 </style>
+```
 
+```
 	<!--HEADER START-->
 	<div class="main-navigation navbar-fixed-top" settings show-if="show_header">
 		<nav class="navbar navbar-default" settings style-setting="background-color:header_bg_color|background-color:header_bg_color">
@@ -144,4 +148,4 @@
 		</nav>
 	</div>
 	<!--HEADER END-->
-`
+```
