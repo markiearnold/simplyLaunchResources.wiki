@@ -23,7 +23,7 @@ section {
 **banner.html**
 ```
 	<!--BANNER START-->
-	<section id="banner" class="section-padding" settings style-setting="background-image:banner_background_image" image-src label="Banner Background Image" content="banner_background_image">
+	<section id="banner" class="section-padding" image-background label="Banner Background Image" content="banner_background_image">
         <div class="overlay-wrapper">
             <div class="overlay" settings style-setting="background:banner_overlay_color|opacity:banner_overlay_opacity"></div>
         </div>		
