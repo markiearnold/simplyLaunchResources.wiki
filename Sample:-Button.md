@@ -15,6 +15,7 @@
 <a settings show-if="show_button" url-link link="button_links_to" text="button_label" label="Banner CTA Link" href="#" class="btn btn-banner button-{{$index}}"></a>
 
 ```
+
 THEME.JSON
 
 ```
