@@ -43,7 +43,8 @@ section {
 THEME.JSON
 
 *SHORTHAND*:
-Use settings:
+
+Use these setting ids in the theme:
 * Background Image: `background_image`
 * Overlay Color: `background_overlay_color`
 * Overlay Opacity: `background_overlay_opacity`
