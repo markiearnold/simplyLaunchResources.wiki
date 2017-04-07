@@ -43,6 +43,11 @@ section {
 THEME.JSON
 
 SHORTHAND:
+Use settings:
+* Background Image: `background_image`
+* Overlay Color: `background_overlay_color`
+* Overlay Opacity: `background_overlay_opacity`
+
 ```
 "content" : {...},
 "default_settings" : {
