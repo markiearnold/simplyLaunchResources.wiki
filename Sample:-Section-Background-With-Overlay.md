@@ -41,6 +41,19 @@ section {
 ```
 
 THEME.JSON
+
+SHORTHAND:
+```
+"default_settings" : {
+  "background" : {
+    "image" : "https://s3.amazonaws.com/belch.io/themes/pesky/img/food1.jpg",
+    "overlay_color" : "#272727",
+    "overlay_opacity" : 0.7
+  }
+}
+```
+
+OR LONG WAY:
 ```
 "block_settings": [
     {
