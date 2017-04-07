@@ -42,7 +42,7 @@ section {
 
 THEME.JSON
 
-SHORTHAND:
+*SHORTHAND*:
 Use settings:
 * Background Image: `background_image`
 * Overlay Color: `background_overlay_color`
@@ -59,6 +59,10 @@ Use settings:
 },
 block_settings" : [...]
 ```
+
+
+***
+
 
 OR LONG WAY:
 ```
