@@ -44,7 +44,7 @@ THEME.JSON
 
 SHORTHAND:
 ```
-"content" : {},
+"content" : {...},
 "default_settings" : {
   "background" : {
     "image" : "https://s3.amazonaws.com/belch.io/themes/pesky/img/food1.jpg",
@@ -52,7 +52,7 @@ SHORTHAND:
     "overlay_opacity" : 0.7
   }
 },
-block_settings" : []
+block_settings" : [...]
 ```
 
 OR LONG WAY:
