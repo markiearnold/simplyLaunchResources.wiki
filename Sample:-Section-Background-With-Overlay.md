@@ -72,7 +72,7 @@ OR LONG WAY:
       "group": "Background",
       "settings": [
         {
-          "id": "banner_background_image",
+          "id": "background_image",
           "label": "Banner Background Image",
           "type": "image",
           "placeholder": "",
@@ -80,7 +80,7 @@ OR LONG WAY:
           "required": false
         },
         {
-          "id": "banner_overlay_color",
+          "id": "background_overlay_color",
           "label": "Banner Overlay Color",
           "type": "color",
           "placeholder": "",
@@ -88,7 +88,7 @@ OR LONG WAY:
           "required": false
         },
         {
-          "id": "banner_overlay_opacity",
+          "id": "background_overlay_opacity",
           "label": "Banner Overlay Opacity",
           "type": "text",
           "placeholder": "0.4",
